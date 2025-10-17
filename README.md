@@ -1,4 +1,3 @@
-
 GreenFund is a decentralized crowdfunding platform built on the Stacks blockchain that enables communities to invest in tokenized renewable energy projects. The platform allows project developers to raise capital for solar, wind, and other clean energy initiatives while providing investors with tokenized ownership and energy dividend returns.
 
 ## 🌱 Mission
